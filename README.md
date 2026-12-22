@@ -2,7 +2,7 @@
 
 **Graduate AI engineer in Melbourne.** Master of Information Technology (High Distinction), Swinburne University of Technology, December 2026.
 
-I build applications around language models, NLP and machine learning, from retrieval pipelines to the interfaces people use. I'm looking for AI/LLM engineering, machine learning engineering and AI-focused software roles.
+I build applications around language models, NLP and machine learning, from retrieval pipelines to the interfaces people use. I've led team projects in RAG, clinical NLP and code migration. I'm looking for AI/LLM engineering, machine learning engineering and AI-focused software roles.
 
 📫 [kavishanyadeesha@gmail.com](mailto:kavishanyadeesha@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kavishankahawevithana/)
 
@@ -15,29 +15,29 @@ I build applications around language models, NLP and machine learning, from retr
 
 ## Featured AI projects
 
-### Android-to-Flutter AI Migration Agent: converts Java Android apps into Flutter projects
+### Capstone Study Assistant: cited answers from course materials
+- Built for a university client, deployed and handed over (Aug to Oct 2026)
+- **My role:** led a team of 7 and built the RAG system: document chunking, local model integration (Llama 3.1 and Qwen) and chat history
+- Passed 15 of 16 chatbot accuracy test questions fully, with the other partly passed
+- **Stack:** Python, FastAPI, Next.js, MongoDB, Ollama, sentence-transformers
+- Client code is not public. An earlier study assistant of mine is here: [Local-LLM-RAG](https://github.com/KavishanYK/Local-LLM-RAG)
+
+### [SACA](https://github.com/KavishanYK/saca-windows-app-v4): offline clinical triage in English and Kriol
+- Research project for a remote Northern Territory community, completed as a working prototype
+- **My role:** led the team, built the whole NLP module and redesigned the user interfaces
+- Speech-to-text, Kriol-to-English translation, symptom extraction and negation detection
+- **Stack:** Python, Whisper, spaCy, MarianMT, BioClinicalBERT, Bi-LSTM, PySide6
+
+### [Android-to-Flutter AI Migration Agent](https://github.com/KavishanYK/Android-to-Flutter-Convertor): converts Java Android apps into Flutter projects
 - Swinburne group project that I led, delivered as a working prototype
-- **My part:** prompt templates, the RAG knowledge base and retrieval tuning, the code conversion and project generation endpoints, and mapping Java screens to their XML layouts
+- **My role:** prompt templates, the RAG knowledge base and retrieval tuning, the code conversion and project generation endpoints, and mapping Java screens to their XML layouts
 - **Stack:** Python, FastAPI, GPT-4o, embeddings, RAG
-
-### [Local-LLM-RAG](https://github.com/KavishanYK/Local-LLM-RAG): study assistant that answers from course materials
-- Hybrid retrieval that combines keyword (BM25-style) and embedding search
-- Cites its sources and declines when the materials don't support an answer
-- Runs against a local Qwen model, with OCR for scanned files and images
-- **Stack:** Python, FastAPI, sentence-transformers, PyMuPDF
-
-### [SACA](https://github.com/KavishanYK/saca-windows-app-v4): clinical triage prototype in English and Kriol
-- Team project: **I built the NLP part**, which turns English or Kriol descriptions into symptoms
-- The app takes text or voice (Whisper) and asks follow-up questions
-- Uses a TensorFlow Lite model, with a rule-based fallback if it can't load
-- A prototype, not a medical device
-- **Stack:** Python, PySide6, Whisper, TensorFlow Lite
 
 ## Other work
 - [MeridianBot](https://github.com/KavishanYK/MeridianBot): rule-based crypto trading bot with risk limits and a Flask dashboard, on testnet by default
 - [Recurved](https://github.com/KavishanYK/recurved-website): Next.js website for my web development service
 
 ## Tools I use
-- **AI and ML:** RAG, NLP, prompt engineering, embeddings, local LLMs, Whisper, TensorFlow Lite
-- **Backend:** Python, FastAPI, Flask
+- **AI and ML:** RAG, NLP, prompt engineering, embeddings, local LLMs, Whisper, spaCy, TensorFlow Lite
+- **Backend:** Python, FastAPI, Flask, MongoDB
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS
