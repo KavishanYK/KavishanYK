@@ -15,6 +15,11 @@ I build applications around language models, NLP and machine learning, from retr
 
 ## Featured AI projects
 
+### Android-to-Flutter AI Migration Agent: converts Java Android apps into Flutter projects
+- Swinburne group project that I led, delivered as a working prototype
+- **My part:** prompt templates, the RAG knowledge base and retrieval tuning, the code conversion and project generation endpoints, and mapping Java screens to their XML layouts
+- **Stack:** Python, FastAPI, GPT-4o, embeddings, RAG
+
 ### [Local-LLM-RAG](https://github.com/KavishanYK/Local-LLM-RAG): study assistant that answers from course materials
 - Hybrid retrieval that combines keyword (BM25-style) and embedding search
 - Cites its sources and declines when the materials don't support an answer
@@ -33,6 +38,6 @@ I build applications around language models, NLP and machine learning, from retr
 - [Recurved](https://github.com/KavishanYK/recurved-website): Next.js website for my web development service
 
 ## Tools I use
-- **AI and ML:** RAG, NLP, embeddings, local LLMs, Whisper, TensorFlow Lite
+- **AI and ML:** RAG, NLP, prompt engineering, embeddings, local LLMs, Whisper, TensorFlow Lite
 - **Backend:** Python, FastAPI, Flask
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS
