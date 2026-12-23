@@ -13,6 +13,8 @@ I build applications around language models, NLP and machine learning, from retr
 - Drafts cover letters on paid plans, and exports CVs to PDF or Word
 - Live on the web with users
 
+![How a user goes from saved experience to a tailored CV in Applylia](assets/applylia-journey.png)
+
 ## Featured AI projects
 
 ### Capstone Study Assistant: cited answers from course materials
@@ -21,6 +23,8 @@ I build applications around language models, NLP and machine learning, from retr
 - Passed 15 of 16 chatbot accuracy test questions fully, with the other partly passed
 - **Stack:** Python, FastAPI, Next.js, MongoDB, Ollama, sentence-transformers
 - Client code is not public. An earlier study assistant of mine is here: [Local-LLM-RAG](https://github.com/KavishanYK/Local-LLM-RAG)
+
+![A student's journey in the Capstone Study Assistant](assets/study-assistant-journey.png)
 
 ### [SACA](https://github.com/KavishanYK/saca-windows-app-v4): offline clinical triage in English and Kriol
 - Research project for a remote Northern Territory community, completed as a working prototype
