@@ -1,6 +1,6 @@
 # Hi, I'm Kavishan Kahawevithana 👋
 
-**Graduate AI engineer in Melbourne.** Master of Information Technology (High Distinction), Swinburne University of Technology, December 2026.
+**AI engineer in Melbourne.** Master of Information Technology (High Distinction), Swinburne University of Technology, December 2026.
 
 I build applications around language models, NLP and machine learning, from retrieval pipelines to the interfaces people use. I've led team projects in RAG, clinical NLP and code migration. I'm looking for AI/LLM engineering, machine learning engineering and AI-focused software roles.
 
