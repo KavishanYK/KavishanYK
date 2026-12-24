@@ -37,6 +37,12 @@ I build applications around language models, NLP and machine learning, from retr
 - **My role:** prompt templates, the RAG knowledge base and retrieval tuning, the code conversion and project generation endpoints, and mapping Java screens to their XML layouts
 - **Stack:** Python, FastAPI, GPT-4o, embeddings, RAG
 
+## Open source
+### [GitHub Job Ready](https://github.com/KavishanYK/github-job-ready): a Claude skill for job seekers
+- Reviews a GitHub profile as a hiring manager would, then helps improve it
+- Nothing public changes without the user's approval
+- MIT licensed, early release
+
 ## Other work
 - [MeridianBot](https://github.com/KavishanYK/MeridianBot): rule-based crypto trading bot with risk limits and a Flask dashboard, on testnet by default
 - [Recurved](https://github.com/KavishanYK/recurved-website): Next.js website for my web development service
